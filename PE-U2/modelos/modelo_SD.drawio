@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="26.0.0"><diagram id="modelo_SD" name="i* 2.0 · Strategic Dependency (SD)"><mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="title" value="i* 2.0 · Strategic Dependency (SD)" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;text;strokeColor=none;fillColor=none;fontSize=24;fontStyle=1;align=left;" vertex="1" parent="1">
+      <mxGeometry x="40" y="15" width="1120" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="sub" value="Dependencias propuestas entre cuatro roles · flechas indican depender → dependum → dependee" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;text;strokeColor=none;fillColor=none;fontSize=13;align=left;fontColor=#516275;" vertex="1" parent="1">
+      <mxGeometry x="40" y="57" width="1120" height="35" as="geometry" />
+    </mxCell>
+    <mxCell id="est" value="Estudiante" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;aspect=fixed;fillColor=#E1EAF1;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="45" y="245" width="135" height="135" as="geometry" />
+    </mxCell>
+    <mxCell id="doc" value="Docente / tutor" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;aspect=fixed;fillColor=#E1EAF1;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="1020" y="245" width="135" height="135" as="geometry" />
+    </mxCell>
+    <mxCell id="resp" value="Responsable académico" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;aspect=fixed;fillColor=#E1EAF1;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="1020" y="575" width="135" height="135" as="geometry" />
+    </mxCell>
+    <mxCell id="sop" value="Soporte tecnológico" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;aspect=fixed;fillColor=#E1EAF1;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="45" y="575" width="135" height="135" as="geometry" />
+    </mxCell>
+    <mxCell id="g" value="Tutoría confirmada" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;rounded=1;arcSize=50;fillColor=#E4F2EA;" vertex="1" parent="1">
+      <mxGeometry x="475" y="130" width="250" height="70" as="geometry" />
+    </mxCell>
+    <mxCell id="t" value="Comunicar tema y disponibilidad" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;shape=hexagon;perimeter=hexagonPerimeter2;size=0.17;fillColor=#FFF1D6;" vertex="1" parent="1">
+      <mxGeometry x="475" y="245" width="250" height="70" as="geometry" />
+    </mxCell>
+    <mxCell id="r" value="Reglas de revisión" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;rounded=0;fillColor=#E4EDF8;" vertex="1" parent="1">
+      <mxGeometry x="820" y="450" width="250" height="70" as="geometry" />
+    </mxCell>
+    <mxCell id="q" value="Acceso autorizado confiable" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;shape=cloud;fillColor=#F4E6F3;" vertex="1" parent="1">
+      <mxGeometry x="475" y="600" width="250" height="70" as="geometry" />
+    </mxCell>
+    <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;exitX=0.7;exitY=0;entryX=0;entryY=0.5;" edge="1" parent="1" source="est" target="g">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;exitX=1;exitY=0.5;entryX=0.3;entryY=0;" edge="1" parent="1" source="g" target="doc">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;exitX=0;exitY=0.35;entryX=1;entryY=0.4;" edge="1" parent="1" source="doc" target="t">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;exitX=0;exitY=0.4;entryX=1;entryY=0.35;" edge="1" parent="1" source="t" target="est">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" edge="1" parent="1" source="doc" target="r">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;exitX=0.5;exitY=1;entryX=0.4;entryY=0;" edge="1" parent="1" source="r" target="resp">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="resp" target="q">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="q" target="sop">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="legend" value="Meta: rectángulo redondeado · Tarea: hexágono · Recurso: rectángulo · Calidad: nube. Dependencias no acordadas." style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;text;strokeColor=none;fillColor=none;align=left;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="40" y="735" width="1100" height="35" as="geometry" />
+    </mxCell>
+  </root>
+</mxGraphModel></diagram></mxfile>
