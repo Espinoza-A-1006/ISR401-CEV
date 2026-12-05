@@ -12,15 +12,21 @@
 | Paralelo | A |
 | Docente | Gleiston Cicerón Guerrero Ulloa, PhD |
 | Grupo | CEV |
-| Período académico | 2026-2027 SPA |
-| Responsable actual | Contreras Chávez Kevin Germán |
-| Vencimiento según el SGA | 5 de diciembre de 2026, 00:00 |
+| Período | 2026-2027 SPA |
+| Responsable | Contreras Chávez Kevin Germán |
+| Fecha límite según SGA | 5 de diciembre de 2026, 00:00 |
 
 ## Estado del equipo
 
-Los integrantes Espinoza Pivaque Angelo Maximiliano y Vaca Romero David Octavio se han retirado del equipo, según lo comunicado por el integrante activo.
+| Integrante | Estado |
+|---|---|
+| Contreras Chávez Kevin Germán | Activo |
+| Espinoza Pivaque Angelo Maximiliano | Retirado |
+| Vaca Romero David Octavio | Retirado |
 
-Contreras Chávez Kevin Germán continúa con la preparación de la actividad. Se mantienen los registros de los aportes anteriores.
+Debido al retiro comunicado de los dos integrantes, Contreras Chávez Kevin Germán asumió la preparación e integración de la presente actividad.
+
+Se conservan los aportes anteriores y el historial de contribuciones del repositorio. La modalidad individual queda sujeta a la autorización del docente.
 
 ## Proyecto
 
@@ -28,84 +34,118 @@ Sistema para la identificación temprana de dificultades académicas mediante el
 
 ## Objetivo
 
-Aplicar técnicas de elicitación y análisis de requisitos para identificar, clasificar, priorizar y modelar los requisitos del proyecto mediante información obtenida de fuentes verificables.
+Aplicar técnicas de elicitación, clasificación, análisis, priorización y modelado de requisitos, manteniendo la trazabilidad de la información obtenida.
 
-## Estructura prevista
+## Resultados obtenidos
+
+- Una entrevista documentada mediante audio, transcripción y consentimiento informado.
+- Diez respuestas completas al cuestionario.
+- Evaluación de cinco características mediante el modelo Kano.
+- Treinta requisitos candidatos clasificados.
+- Priorización preliminar mediante MoSCoW.
+- Matriz de poder e interés.
+- Modelo conceptual de nueve clases.
+- Modelos estratégicos i* SD y SR.
+- Diagrama UML con diez casos de uso.
+- Tres especificaciones de casos de uso.
+- Cinco historias de usuario con criterios BDD.
+- Dos conflictos potenciales con estrategias de resolución.
+- Fundamentación teórica con diez referencias bibliográficas.
+- Informe LaTeX compilado de diecisiete páginas.
+
+## Estructura del proyecto
 
 | Archivo o carpeta | Contenido |
 |---|---|
-| main.tex | Código fuente del informe |
-| referencias.bib | Referencias bibliográficas |
-| main.pdf | Informe compilado |
-| evidencias/ | Instrumentos y registros de elicitación |
-| modelos/ | Diagramas y fuentes editables |
-| datos/ | Datos y matrices de requisitos |
-| README.md | Documentación de la actividad |
+| [main.tex](main.tex) | Código fuente del informe |
+| [main.pdf](main.pdf) | Informe compilado |
+| [referencias.bib](referencias.bib) | Bibliografía |
+| [datos/](datos/) | Resultados, requisitos y análisis Kano |
+| [evidencias/](evidencias/) | Instrumentos y registros anonimizados |
+| [modelos/](modelos/) | Diagramas editables y figuras |
 
-## Requisitos previstos de compilación
+## Requisitos de compilación
 
 - Distribución: TeX Live o MiKTeX.
 - Compilador: pdfLaTeX.
 - Procesador bibliográfico: Biber.
 - Archivo principal: main.tex.
 - Codificación: UTF-8.
-- Bibliografía: referencias.bib.
 - Estilo bibliográfico: IEEE.
 
-Paquetes previstos:
+### Paquetes LaTeX
 
 - inputenc
 - fontenc
 - babel
 - geometry
 - lmodern
-- amssymb
+- xcolor
 - array
 - tabularx
 - longtable
+- amssymb
 - graphicx
-- xcolor
 - hyperref
+- csquotes
 - biblatex
 - biblatex-ieee
 
 ## Procedimiento de compilación
 
-Una vez incorporados los archivos fuente, descargar una copia limpia del repositorio y acceder a la carpeta PE-U2.
+Descargar o clonar el repositorio completo en una carpeta nueva.
 
-Ejecutar en el siguiente orden:
+Desde la raíz del repositorio, ejecutar:
 
 ```bash
+cd PE-U2
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 biber main
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-El archivo resultante será main.pdf.
+El resultado se genera en el archivo main.pdf.
 
-También se puede utilizar Overleaf, seleccionando pdfLaTeX como compilador y main.tex como documento principal.
+### Compilación en Overleaf
 
-## Verificación antes de la entrega
+1. Crear un proyecto nuevo.
+2. Importar el contenido completo de PE-U2.
+3. Mantener la estructura original de las carpetas.
+4. Seleccionar main.tex como documento principal.
+5. Seleccionar pdfLaTeX como compilador.
+6. Recompilar y verificar las referencias bibliográficas.
 
-- [ ] Código fuente completo.
-- [ ] Bibliografía incluida.
-- [ ] Compilación sin errores.
-- [ ] Citas bibliográficas resueltas.
-- [ ] Referencias cruzadas resueltas.
-- [ ] Diagramas y evidencias disponibles.
-- [ ] PDF correspondiente al código fuente.
-- [ ] Compilación desde una copia limpia del repositorio.
-- [ ] Portada del SGA con fecha límite y URL completa.
+El archivo referencias.bib y las cinco imágenes PNG de la carpeta modelos son necesarios para reproducir correctamente el informe.
 
-## Privacidad e integridad académica
+## Evidencias y protección de datos
 
-Las evidencias de campo deben corresponder a actividades realmente realizadas.
+Los registros públicos se encuentran anonimizados.
 
-Los audios, consentimientos firmados y datos personales de terceros se conservarán en un espacio institucional privado.
+Los audios originales, consentimientos firmados y datos personales deben conservarse en un espacio institucional privado con acceso autorizado al docente.
 
-El manifiesto de evidencias registrará los archivos originales y sus huellas SHA-256.
+El archivo evidencias/MANIFIESTO.md contiene la identificación y las huellas SHA-256 de los archivos originales.
+
+## Limitaciones del estudio
+
+El análisis se realizó con una entrevista y diez respuestas al cuestionario. Estos resultados tienen carácter exploratorio y no representan a toda la población estudiantil.
+
+La modalidad de la entrevista requiere confirmación. Los modelos, las prioridades y las estrategias de resolución constituyen propuestas pendientes de validación.
+
+No se realizaron negociaciones definitivas con docentes y responsables académicos.
+
+## Uso de inteligencia artificial
+
+Se utilizó ChatGPT como herramienta de apoyo para la organización documental, formulación de requisitos candidatos, análisis de datos, elaboración de modelos, fundamentación teórica y revisión técnica de LaTeX.
+
+La declaración detallada se encuentra en el informe.
 
 ## Estado de la actividad
 
-En desarrollo. Las dependencias y los resultados de compilación se actualizarán después de verificar el informe definitivo.
+Informe integrado y compilado en Overleaf, con los resultados disponibles de elicitación y análisis de requisitos.
+
+Se mantiene pendiente la comprobación de compilación desde una copia limpia del repositorio publicado y la validación de las limitaciones académicas descritas.
+
+## Repositorio
+
+https://github.com/Espinoza-A-1006/ISR401-CEV
