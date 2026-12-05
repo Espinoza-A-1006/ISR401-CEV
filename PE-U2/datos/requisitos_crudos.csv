@@ -1,0 +1,133 @@
+id,fuente,necesidad_resumida,naturaleza
+CR-01,ENT-01 P1,"Reconoce dificultades cuando no comprende el tema, no consigue iniciar ejercicios y las notas quedan por debajo de sus metas.",Resumen de respuesta
+CR-02,ENT-01 P2,"Consulta notas publicadas en el SGA, calcula su avance y conversa con el docente si detecta una posible equivocación.",Resumen de respuesta
+CR-03,ENT-01 P3,"Las notas se actualizan en momentos distintos; revisa materias por separado y solicita resumen, promedio general y ponderaciones.",Resumen de respuesta
+CR-04,ENT-01 P4,"Primero estudia materiales y ejercicios, después pregunta a compañeros; solicita apoyo docente o tutoría grupal si persiste la dificultad.",Resumen de respuesta
+CR-05,ENT-01 P5,Consulta disponibilidad después de clase o por mensajes y acuerda día y hora sin coincidir con otras clases.,Resumen de respuesta
+CR-06,ENT-01 P6,"Le cuesta encontrar disponibilidad común, confirmar la tutoría y reorganizarse cuando cambia el horario.",Resumen de respuesta
+CR-07,ENT-01 P7,Valora alertas para detectar descensos y posibles errores en las notas.,Resumen de respuesta
+CR-08,ENT-01 P8,Propone un asistente visual animado para comunicar problemas en una materia.,Resumen de respuesta
+CR-09,ENT-01 P9,Prefiere acceso a sus propias notas y al docente autorizado; rechaza que otros estudiantes las vean sin permiso.,Resumen de respuesta
+CR-10,ENT-01 P10,"Considera esenciales la consulta de notas, las alertas, el seguimiento y la solicitud de tutorías; pide navegación sencilla.",Resumen de respuesta
+CR-11,ENT-01 P11,Prefiere celular para consultar novedades y computadora para información detallada y gráficos; quiere utilizar ambos.,Resumen de respuesta
+CR-12,ENT-01 P12,"Solicita recordatorios de tutorías y tareas, recomendaciones de estudio, historial de tutorías y aviso sonoro ante actividades próximas al cierre.",Resumen de respuesta
+CR-013,ENC-01 P1,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-014,ENC-01 P2,A veces,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-015,ENC-01 P3,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-016,ENC-01 P4,A veces,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-017,ENC-01 P5,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-018,ENC-01 P6,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-019,ENC-01 P7,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-020,ENC-01 P8,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-021,ENC-01 P9,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-022,ENC-01 P10,Ambos,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-023,ENC-01 P11,"A veces se me dificulta llevar un seguimiento constante de mis calificaciones, ya que no siempre tengo toda la información organizada en un solo lugar. También puede pasar que no identifique a tiempo cuándo estoy teniendo un bajo rendimiento en alguna materia, lo que dificulta tomar medidas para mejorar.",Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-024,ENC-01 P12,"Considero que el sistema debería incluir notificaciones sobre fechas de evaluaciones, tareas pendientes y actividades académicas. También sería útil que ofreciera recomendaciones para mejorar el rendimiento y permitiera visualizar el progreso de cada materia de manera sencilla.",Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-025,ENC-02 P1,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-026,ENC-02 P2,A veces,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-027,ENC-02 P3,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-028,ENC-02 P4,A veces,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-029,ENC-02 P5,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-030,ENC-02 P6,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-031,ENC-02 P7,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-032,ENC-02 P8,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-033,ENC-02 P9,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-034,ENC-02 P10,Ambos,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-035,ENC-02 P11,No tener esa opcion de poder revisar y controlar o dar sugerencias de como poder mejorar,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-036,ENC-02 P12,Un sonido personalizado para cada materia ,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-037,ENC-03 P1,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-038,ENC-03 P2,A veces,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-039,ENC-03 P3,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-040,ENC-03 P4,A veces,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-041,ENC-03 P5,3.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-042,ENC-03 P6,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-043,ENC-03 P7,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-044,ENC-03 P8,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-045,ENC-03 P9,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-046,ENC-03 P10,Computadora,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-047,ENC-03 P11,Dejar las tareas o el estudio para el último momento por falta de ganas o por sentirse abrumado,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-048,ENC-03 P12,Me gustaría que tuviera una calculadora o simulador para saber qué calificación necesito sacar en los próximos exámenes para aprobar o subir mi promedio,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-049,ENC-04 P1,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-050,ENC-04 P2,A veces,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-051,ENC-04 P3,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-052,ENC-04 P4,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-053,ENC-04 P5,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-054,ENC-04 P6,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-055,ENC-04 P7,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-056,ENC-04 P8,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-057,ENC-04 P9,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-058,ENC-04 P10,Celular,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-059,ENC-04 P11,Bloquearse ante los exámenes o sentirse superado por la carga académica,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-060,ENC-04 P12,"Debería incorporar notificaciones automáticas que avisen con anticipación sobre fechas de entrega de tareas, exámenes próximos y caída en el promedio",Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-061,ENC-05 P1,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-062,ENC-05 P2,A veces,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-063,ENC-05 P3,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-064,ENC-05 P4,A veces,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-065,ENC-05 P5,3.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-066,ENC-05 P6,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-067,ENC-05 P7,2.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-068,ENC-05 P8,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-069,ENC-05 P9,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-070,ENC-05 P10,Ambos,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-071,ENC-05 P11," Dormir pocas horas o tener malos horarios de sueño, lo que afecta la memoria y la energía",Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-072,ENC-05 P12,Debería mostrar gráficos visuales sencillos para comparar mi rendimiento actual con meses anteriores y ver en qué materias estoy mejorando o bajando,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-073,ENC-06 P1,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-074,ENC-06 P2,Siempre,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-075,ENC-06 P3,No,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-076,ENC-06 P4,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-077,ENC-06 P5,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-078,ENC-06 P6,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-079,ENC-06 P7,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-080,ENC-06 P8,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-081,ENC-06 P9,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-082,ENC-06 P10,Celular,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-083,ENC-06 P11,En ocasiones me cuesta organizar mis actividades y estar pendiente de todas mis calificaciones. También considero que sería bueno contar con una herramienta que me permita conocer mi progreso académico y saber en qué materias necesito dedicar más tiempo.,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-084,ENC-06 P12,"Me gustaría que el sistema tuviera un calendario académico donde se puedan registrar las fechas de exámenes, entrega de trabajos y otras actividades importantes. Así sería más fácil organizar mi tiempo y evitar olvidar alguna tarea.",Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-085,ENC-07 P1,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-086,ENC-07 P2,A veces,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-087,ENC-07 P3,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-088,ENC-07 P4,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-089,ENC-07 P5,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-090,ENC-07 P6,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-091,ENC-07 P7,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-092,ENC-07 P8,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-093,ENC-07 P9,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-094,ENC-07 P10,Ambos,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-095,ENC-07 P11,El tiempo y cronogramas ,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-096,ENC-07 P12,no se ,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-097,ENC-08 P1,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-098,ENC-08 P2,Siempre,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-099,ENC-08 P3,No,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-100,ENC-08 P4,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-101,ENC-08 P5,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-102,ENC-08 P6,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-103,ENC-08 P7,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-104,ENC-08 P8,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-105,ENC-08 P9,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-106,ENC-08 P10,Celular,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-107,ENC-08 P11,A veces resulta complicado llevar un seguimiento de todas las calificaciones y conocer con claridad cómo voy avanzando en cada asignatura.,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-108,ENC-08 P12,"Me gustaría que incluyera un calendario con las fechas de evaluaciones, tareas y actividades académicas para organizar mejor el tiempo.",Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-109,ENC-09 P1,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-110,ENC-09 P2,Siempre,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-111,ENC-09 P3,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-112,ENC-09 P4,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-113,ENC-09 P5,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-114,ENC-09 P6,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-115,ENC-09 P7,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-116,ENC-09 P8,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-117,ENC-09 P9,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-118,ENC-09 P10,Ambos,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-119,ENC-09 P11,El tiempo y el estres,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-120,ENC-09 P12,no se,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-121,ENC-10 P1,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-122,ENC-10 P2,A veces,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-123,ENC-10 P3,Sí,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-124,ENC-10 P4,A veces,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-125,ENC-10 P5,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-126,ENC-10 P6,3.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-127,ENC-10 P7,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-128,ENC-10 P8,4.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-129,ENC-10 P9,5.0,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-130,ENC-10 P10,Ambos,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-131,ENC-10 P11,En algunas ocasiones se me dificulta identificar cuáles son las asignaturas en las que tengo un rendimiento más bajo. También necesito organizar mejor mis actividades y revisar constantemente mis calificaciones para saber si estoy mejorando.,Respuesta de cuestionario; no equivale necesariamente a requisito
+CR-132,ENC-10 P12,Sería útil que el sistema mostrara gráficos del rendimiento académico y recomendaciones para mejorar en las asignaturas donde se presenten dificultades.,Respuesta de cuestionario; no equivale necesariamente a requisito
