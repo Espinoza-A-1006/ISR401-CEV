@@ -1,0 +1,31 @@
+id,tipo,requisito,origen,prioridad_propuesta,justificacion,criterio_verificacion_propuesto,estado
+RC-01,FR,Solicitar una tutoría indicando la asignatura.,"ENT-01 P4,P10; ENC-01 P7",Must,Iniciar el apoyo académico.,Enviar una solicitud con asignatura y comprobar su registro.,Candidato; sin validación institucional
+RC-02,FR,Consultar el estado de una solicitud propia.,ENT-01 P6,Must,Evitar incertidumbre sobre confirmación.,Consultar una solicitud pendiente y una confirmada.,Candidato; sin validación institucional
+RC-03,FR,Proponer un horario de tutoría.,ENT-01 P5,Must,Coordinar disponibilidad.,Registrar una propuesta de día y hora.,Candidato; sin validación institucional
+RC-04,FR,Confirmar el horario acordado de una tutoría.,"ENT-01 P5,P6",Must,Distinguir propuesta y acuerdo.,Confirmar una propuesta y consultar su estado.,Candidato; sin validación institucional
+RC-05,FR,Solicitar un cambio de horario de tutoría.,ENT-01 P6,Should,Adaptarse a cambios.,Cambiar una propuesta y mantener visible el estado.,Candidato; sin validación institucional
+RC-06,FR,Consultar el horario vigente de una tutoría.,"ENT-01 P5,P6",Must,Evitar asistencia en hora equivocada.,Consultar el último horario confirmado.,Candidato; sin validación institucional
+RC-07,D,"Conservar día, hora y estado de cada tutoría.","ENT-01 P5,P6 (derivado)",Must,Identificar la sesión.,Verificar que los tres datos queden registrados.,Candidato; sin validación institucional
+RC-08,FR,Consultar recursos de estudio asociados a una asignatura.,ENT-01 P4 (derivado),Should,Apoyar estudio autónomo.,Abrir un recurso asociado a la materia.,Candidato; sin validación institucional
+RC-09,FR,Consultar recursos o temas revisados en tutorías anteriores.,ENT-01 P12,Should,Facilitar el repaso.,Consultar recursos de una sesión previa.,Candidato; sin validación institucional
+RC-10,FR,Consultar el historial propio de tutorías.,ENT-01 P12,Should,Dar continuidad al apoyo.,Listar sesiones previas del estudiante.,Candidato; sin validación institucional
+RC-11,FR,Solicitar una tutoría grupal.,ENT-01 P4,Could,Atender dudas compartidas.,Registrar solicitud con modalidad grupal.,Candidato; sin validación institucional
+RC-12,FR,Mostrar el promedio general del estudiante.,ENT-01 P3,Should,Evitar cálculos dispersos.,Comparar promedio mostrado con cálculo de prueba.,Candidato; sin validación institucional
+RC-13,NFR,"Ofrecer navegación que permita localizar notas, alertas y tutorías.",ENT-01 P10,Must,Facilitar el uso.,Validar tareas de navegación con usuarios; umbral pendiente.,Candidato; sin validación institucional
+RC-14,FR,Consultar las calificaciones propias por asignatura.,"ENT-01 P2,P10; ENC-01 P6",Must,Conocer rendimiento.,Consultar las notas de una materia autorizada.,Candidato; sin validación institucional
+RC-15,FR,Consultar un resumen de rendimiento de todas las materias propias.,"ENT-01 P3,P10; ENC-01 P11",Must,Centralizar información.,Mostrar las materias matriculadas en una vista.,Candidato; sin validación institucional
+RC-16,FR,Generar una alerta al detectar una disminución según reglas aprobadas.,"ENT-01 P7,P10; ENC-01 P5",Must,Advertir dificultades.,Probar con un caso que cumpla la regla; umbral pendiente.,Candidato; sin validación institucional
+RC-17,FR,Permitir al docente autorizado consultar notas de su asignatura.,ENT-01 P9,Must,Orientar el apoyo.,Probar acceso docente a una asignatura autorizada.,Candidato; sin validación institucional
+RC-18,FR,Mostrar avisos de actividades académicas pendientes.,ENT-01 P12; ENC-01 P12,Should,Prevenir olvidos.,Mostrar una actividad pendiente registrada.,Candidato; sin validación institucional
+RC-19,FR,Reportar una posible inconsistencia en una nota.,"ENT-01 P2,P7 (derivado)",Should,Facilitar revisión.,Enviar un reporte asociado a una nota; flujo pendiente.,Candidato; sin validación institucional
+RC-20,D,Identificar la asignatura y fecha de actualización de cada calificación.,ENT-01 P3 (derivado),Must,Distinguir notas actualizadas.,Verificar datos en un registro de prueba.,Candidato; sin validación institucional
+RC-21,NFR,Impedir que estudiantes no autorizados consulten notas ajenas.,ENT-01 P9; ENC-01 P9,Must,Proteger privacidad.,Intentar acceder con otra cuenta y comprobar denegación.,Candidato; sin validación institucional
+RC-22,FR,Mostrar ponderaciones de actividades de la asignatura.,ENT-01 P3,Should,Ayudar a interpretar notas.,Comparar ponderaciones con una configuración de prueba.,Candidato; sin validación institucional
+RC-23,NFR,Permitir uso de funciones principales desde celular y computadora.,ENT-01 P11; ENC-01 P10,Must,Acceso desde ambos dispositivos.,Ejecutar las tareas principales en ambos dispositivos.,Candidato; sin validación institucional
+RC-24,FR,Visualizar gráficos de evolución del rendimiento.,"ENT-01 P11; ENC-01 P12,P21,P22",Could,Facilitar interpretación visual.,Mostrar gráfico con datos de prueba.,Candidato; sin validación institucional
+RC-25,R,Excluir la publicación abierta de calificaciones individuales.,ENT-01 P9 (derivado),Won't,No exponer información personal.,Comprobar ausencia de una vista pública de notas.,Candidato; sin validación institucional
+RC-26,FR,Enviar recordatorios de tutorías programadas.,"ENT-01 P12; ENC-01 P8,P19,P20",Should,Reducir olvidos.,Probar recordatorio; anticipación por confirmar.,Candidato; sin validación institucional
+RC-27,FR,Mostrar recomendaciones para organizar el estudio.,ENT-01 P12; ENC-01 P12,Could,Complementar el acompañamiento.,Mostrar una recomendación sin afirmar diagnóstico.,Candidato; sin validación institucional
+RC-28,FR,Avisar con sonido al abrir el sistema si una actividad está próxima al cierre.,ENT-01 P12,Could,Hacer visible la urgencia.,Probar aviso con fecha próxima; umbral y preferencia pendientes.,Candidato; sin validación institucional
+RC-29,FR,Advertir coincidencias entre tutorías y horarios de clase registrados.,"ENT-01 P5,P6 (derivado)",Should,Reducir choques de horario.,Probar dos intervalos superpuestos.,Candidato; sin validación institucional
+RC-30,FR,Presentar un asistente visual animado para comunicar alertas.,ENT-01 P8,Could,Preferencia de presentación.,Probar que una alerta pueda mostrarse también como texto.,Candidato; sin validación institucional
