@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="26.0.0"><diagram id="casos_de_uso" name="UML · Diagrama de casos de uso"><mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="900" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="title" value="UML · Diagrama de casos de uso" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;text;strokeColor=none;fillColor=none;fontSize=24;fontStyle=1;align=left;" vertex="1" parent="1">
+      <mxGeometry x="40" y="15" width="1170" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="sub" value="Sistema de identificación temprana de dificultades académicas · propuestas RC-01 a RC-30" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;text;strokeColor=none;fillColor=none;fontSize=13;align=left;fontColor=#516275;" vertex="1" parent="1">
+      <mxGeometry x="40" y="57" width="1170" height="35" as="geometry" />
+    </mxCell>
+    <mxCell id="system" value="Sistema de seguimiento académico y tutorías" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;rounded=0;fillColor=#FAFCFE;verticalAlign=top;fontStyle=1;spacingTop=12;strokeWidth=2;" vertex="1" parent="1">
+      <mxGeometry x="230" y="115" width="800" height="700" as="geometry" />
+    </mxCell>
+    <mxCell id="student" value="Estudiante" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#FFFFFF;" vertex="1" parent="1">
+      <mxGeometry x="40" y="355" width="100" height="140" as="geometry" />
+    </mxCell>
+    <mxCell id="teacher" value="Docente / tutor" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#FFFFFF;" vertex="1" parent="1">
+      <mxGeometry x="1100" y="350" width="100" height="140" as="geometry" />
+    </mxCell>
+    <mxCell id="cu1" value="CU-01 · Solicitar tutoría&#10;RC-01" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;fillColor=#E7F0F8;" vertex="1" parent="1">
+      <mxGeometry x="270" y="185" width="220" height="82" as="geometry" />
+    </mxCell>
+    <mxCell id="cu2" value="CU-02 · Confirmar horario&#10;RC-04" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;fillColor=#E7F0F8;" vertex="1" parent="1">
+      <mxGeometry x="760" y="185" width="220" height="82" as="geometry" />
+    </mxCell>
+    <mxCell id="cu3" value="CU-03 · Consultar notas autorizadas&#10;RC-17" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;fillColor=#E7F0F8;" vertex="1" parent="1">
+      <mxGeometry x="760" y="340" width="220" height="82" as="geometry" />
+    </mxCell>
+    <mxCell id="cu4" value="CU-04 · Consultar estado&#10;RC-02" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;fillColor=#E7F0F8;" vertex="1" parent="1">
+      <mxGeometry x="270" y="340" width="220" height="82" as="geometry" />
+    </mxCell>
+    <mxCell id="cu5" value="CU-05 · Proponer horario&#10;RC-03" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;fillColor=#E7F0F8;" vertex="1" parent="1">
+      <mxGeometry x="515" y="185" width="220" height="82" as="geometry" />
+    </mxCell>
+    <mxCell id="cu6" value="CU-06 · Cambiar horario&#10;RC-05" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;fillColor=#E7F0F8;" vertex="1" parent="1">
+      <mxGeometry x="515" y="340" width="220" height="82" as="geometry" />
+    </mxCell>
+    <mxCell id="cu7" value="CU-07 · Consultar historial&#10;RC-10" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;fillColor=#E7F0F8;" vertex="1" parent="1">
+      <mxGeometry x="270" y="495" width="220" height="82" as="geometry" />
+    </mxCell>
+    <mxCell id="cu8" value="CU-08 · Consultar resumen&#10;RC-15" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;fillColor=#E7F0F8;" vertex="1" parent="1">
+      <mxGeometry x="270" y="650" width="220" height="82" as="geometry" />
+    </mxCell>
+    <mxCell id="cu9" value="CU-09 · Verificar permisos&#10;RC-21" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;fillColor=#E7F0F8;" vertex="1" parent="1">
+      <mxGeometry x="760" y="650" width="220" height="82" as="geometry" />
+    </mxCell>
+    <mxCell id="cu10" value="CU-10 · Solicitar tutoría grupal&#10;RC-11" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;ellipse;fillColor=#E7F0F8;" vertex="1" parent="1">
+      <mxGeometry x="515" y="495" width="220" height="82" as="geometry" />
+    </mxCell>
+    <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeColor=#8295A6;" edge="1" parent="1" source="student" target="cu1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeColor=#8295A6;" edge="1" parent="1" source="student" target="cu4">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeColor=#8295A6;" edge="1" parent="1" source="student" target="cu5">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeColor=#8295A6;" edge="1" parent="1" source="student" target="cu6">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeColor=#8295A6;" edge="1" parent="1" source="student" target="cu7">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeColor=#8295A6;" edge="1" parent="1" source="student" target="cu8">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeColor=#8295A6;" edge="1" parent="1" source="student" target="cu10">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeColor=#8295A6;" edge="1" parent="1" source="teacher" target="cu2">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeColor=#8295A6;" edge="1" parent="1" source="teacher" target="cu3">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeColor=#8295A6;" edge="1" parent="1" source="teacher" target="cu5">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeColor=#8295A6;" edge="1" parent="1" source="teacher" target="cu6">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e12" value="«include»" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1" source="cu3" target="cu9">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e13" value="«include»" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1" source="cu8" target="cu9">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e14" value="«include»" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1" source="cu6" target="cu5">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="cu10" target="cu1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e16" value="«extend»" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;strokeWidth=1.4;strokeColor=#536A7A;endArrow=none;labelBackgroundColor=#FFFFFF;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1" source="cu6" target="cu4">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="legend" value="Generalización: tutoría grupal especializa solicitud. Extensión: cambio desde consulta de estado, si procede. Relaciones propuestas." style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#17365D;strokeColor=#365B7A;strokeWidth=1.5;text;strokeColor=none;fillColor=none;align=left;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="40" y="845" width="1170" height="35" as="geometry" />
+    </mxCell>
+  </root>
+</mxGraphModel></diagram></mxfile>
