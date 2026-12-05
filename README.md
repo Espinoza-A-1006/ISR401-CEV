@@ -107,3 +107,41 @@ deben corresponder a la entrevista efectivamente realizada.
 
 Las instrucciones específicas de esta actividad están en
 [GA/TL-02/README.md](GA/TL-02/README.md).
+
+## Estado actual del equipo CEV
+
+Actualización: 4 de diciembre de 2026.
+
+| Integrante | Estado actual |
+|---|---|
+| Contreras Chávez Kevin Germán | Activo |
+| Espinoza Pivaque Angelo Maximiliano | Retirado |
+| Vaca Romero David Octavio | Retirado |
+
+Debido al retiro comunicado de los dos integrantes, Contreras Chávez Kevin Germán continúa con el desarrollo de la presente actividad.
+
+Se conservan los aportes realizados por los anteriores integrantes en las actividades previas y el historial de contribuciones del repositorio. La modalidad de entrega queda sujeta a la autorización del docente.
+
+## GA-PE-02 - SUM — Práctica experimental Unidad II
+
+### Proyecto
+
+Sistema para la identificación temprana de dificultades académicas mediante el análisis de indicadores de rendimiento estudiantil.
+
+### Datos académicos
+
+- Asignatura: Ingeniería de Requerimientos (ISR-401).
+- Nivel: Cuarto nivel.
+- Paralelo: A.
+- Grupo: CEV.
+- Docente: Gleiston Cicerón Guerrero Ulloa, PhD.
+- Período académico: 2026-2027 SPA.
+
+### Organización de la actividad
+
+- [Documentación de la actividad](PE-U2/README.md)
+- [Evidencias](PE-U2/evidencias/)
+- [Modelos](PE-U2/modelos/)
+- [Datos](PE-U2/datos/)
+
+El estado del informe y las instrucciones de compilación se documentan en el README de la carpeta PE-U2.
