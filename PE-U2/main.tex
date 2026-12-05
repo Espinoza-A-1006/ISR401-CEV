@@ -1,0 +1,267 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx,longtable,amssymb,graphicx}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=ieee]{biblatex}
+\addbibresource{referencias.bib}
+\definecolor{azul}{HTML}{17365D}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\pendiente}[1]{\textcolor{azul}{\textbf{Pendiente:} #1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\begin{document}
+\begin{titlepage}
+\centering
+{\Large\bfseries Universidad Técnica Estatal de Quevedo\par}
+\vspace{0.4cm}
+Facultad de Ciencias de la Computación\par Carrera de Software\par
+\vspace{1.3cm}
+{\LARGE\bfseries GA-PE-02 -- SUM\par}
+\vspace{0.3cm}
+{\large Práctica experimental Unidad II: Elicitación y análisis de requisitos\par}
+\vspace{1cm}
+{\large Sistema para la identificación temprana de dificultades académicas mediante el análisis de indicadores de rendimiento estudiantil\par}
+\vspace{1cm}
+\begin{tabularx}{\textwidth}{@{}p{3.5cm}Y@{}}
+Asignatura & Ingeniería de Requerimientos (ISR-401)\\
+Nivel y paralelo & Cuarto nivel -- A\\
+Docente & Gleiston Cicerón Guerrero Ulloa, PhD\\
+Grupo & CEV\\
+Integrante activo & Contreras Chávez Kevin Germán\\
+Período & 2026--2027 SPA\\
+Cierre mostrado en SGA & 5 de diciembre de 2026, 00:00\\
+\end{tabularx}
+\vfill
+{\large\bfseries Informe de avance con evidencia aportada\par}
+\vspace{0.4cm}
+\small\mbox{\url{https://github.com/Espinoza-A-1006/ISR401-CEV}}\par
+\end{titlepage}
+\tableofcontents
+\clearpage
+
+\section{Contexto y alcance}
+El proyecto de referencia es el sistema para la identificación temprana de dificultades académicas mediante el análisis de indicadores de rendimiento estudiantil. El taller GA-TL-02 exploró, mediante un juego de roles, el proceso de solicitud, coordinación y seguimiento de tutorías. La simulación sirve para formular preguntas e hipótesis de diseño, no para demostrar cómo se realiza el proceso en una institución real.
+
+\textbf{Estado de la evidencia:} se recibió un consentimiento firmado, un archivo de audio de 10 minutos y 10,517 segundos, una transcripción con doce preguntas y diez respuestas completas al cuestionario. La modalidad de la entrevista (espontánea o ensayo con guion de apoyo) debe ser confirmada por el responsable; el audio no se ha cotejado con la transcripción. Los datos permiten un análisis exploratorio, pero no satisfacen por sí solos los mínimos de participantes de la rúbrica completa.
+\section{Fundamentación teórica}
+\subsection{Ingeniería de requisitos y ciclo de vida}
+La ingeniería de requisitos aborda la identificación, el análisis, la especificación, la validación y la gestión de las necesidades del sistema \cite{swebok2024}. La norma ISO/IEC/IEEE 29148:2018 aborda los procesos de ingeniería de requisitos en el ciclo de vida; las normas ISO/IEC/IEEE 15288:2023 y 12207:2017 se refieren, respectivamente, al ciclo de vida de sistemas y de software \cite{ieee29148,iso15288,iso12207}. Se identifica también el libro de Pohl como fuente de consulta para profundizar en métodos de ingeniería de requisitos \cite{pohl2025}; no se atribuyen reglas textuales ni números de secciones sin cotejar la obra.
+
+En el proyecto, las necesidades de seguimiento académico deben distinguirse de las decisiones de diseño. Por ejemplo, advertir una disminución del rendimiento es una necesidad candidata; el umbral que activa una alerta es una regla todavía por acordar con los responsables académicos.
+
+\subsection{Fuentes, partes interesadas y elicitación}
+El marco de SWEBOK contempla fuentes de requisitos y técnicas de elicitación como parte de la ingeniería de requisitos \cite{swebok2024}. IREB incluye la identificación y documentación de requisitos, la resolución de conflictos y la validación entre sus objetivos de formación \cite{irebfl}.
+
+En este caso, los estudiantes aportan información sobre sus dificultades y las tutorías. Los docentes pueden aportar criterios de atención y revisión de calificaciones; la coordinación académica, reglas institucionales; y soporte tecnológico, restricciones de integración. Las tres últimas perspectivas requieren consulta directa. La matriz de poder e interés permite organizar esta consulta mediante una valoración preliminar.
+
+La entrevista permite profundizar en experiencias particulares mediante preguntas y repreguntas. El cuestionario permite comparar valoraciones de varios participantes con un instrumento común. La observación y el análisis documental pueden complementar esas técnicas, por ejemplo, examinando el proceso de solicitud de tutorías o las reglas vigentes, pero no se presentan como técnicas ejecutadas en este informe. La elección de una técnica depende del acceso a las fuentes y del propósito de la consulta.
+
+\subsection{Clasificación, calidad y trazabilidad}
+SWEBOK distingue categorías de requisitos, entre ellas los funcionales y los no funcionales, y considera la trazabilidad y los criterios de aceptación en la ingeniería de requisitos \cite{swebok2024}. ISO/IEC 25010:2023 define un modelo de calidad del producto \cite{iso25010}.
+
+En esta práctica se utiliza FR para comportamientos del sistema, NFR para condiciones de calidad, D para información que se necesita conservar y R para restricciones. Los candidatos sobre navegación, compatibilidad y protección de datos se relacionan de forma preliminar con capacidad de interacción, flexibilidad de uso en distintos entornos y seguridad; las métricas y la clasificación específica deberán revisarse contra la norma. Cada candidato mantiene un identificador, fuente, prioridad y criterio de verificación en el CSV. Una interpretación derivada se distingue de una solicitud explícita.
+
+\subsection{Priorización y modelo Kano}
+MoSCoW distingue Must Have, Should Have, Could Have y Won't Have en el alcance de una entrega \cite{moscow}. En el caso estudiado se propone dar prioridad a las notas, las alertas y el acceso autorizado. La prioridad es una decisión preliminar de alcance y no un acuerdo con los responsables.
+
+Kano analiza la reacción ante la presencia y ausencia de una característica mediante pares de preguntas \cite{wu2015}. La matriz de doble entrada permite clasificar respuestas como atractivas, de rendimiento, obligatorias, indiferentes, inversas o cuestionables. Se analiza la frecuencia por categoría y se conserva cualquier empate. Kano informa sobre preferencias; MoSCoW expresa una decisión de alcance. No existe una equivalencia automática entre ambas técnicas.
+
+\subsection{Modelado conceptual, metas y escenarios}
+El análisis de requisitos comprende actividades de modelado y especificación, incluyendo representaciones y criterios de aceptación \cite{swebok2024}. En el modelo conceptual se representan entidades del dominio, atributos y asociaciones; no se pretende definir todavía una base de datos implementada.
+
+El lenguaje i* 2.0 contempla actores, dependencias, metas, tareas, recursos y cualidades, así como relaciones de refinamiento y contribución \cite{istar2016}. El SD propuesto representa dependencias entre roles; el SR explora intenciones del estudiante. En el proyecto, los diagramas sirven como hipótesis de discusión y no como acuerdos institucionales.
+
+Los casos de uso describen interacciones entre actores y sistema, mientras que las historias y los criterios Dado--Cuando--Entonces permiten expresar comportamientos verificables. Se proponen escenarios normales y uno de acceso indebido para examinar condiciones de seguridad. Su aceptación requiere revisión con usuarios.
+
+\subsection{Conflictos y negociación}
+La resolución de conflictos forma parte del análisis y la elicitación de requisitos \cite{swebok2024,irebfl}. El procedimiento propuesto consiste en identificar las necesidades que entran en tensión, consultar a los actores afectados, comparar alternativas y registrar la decisión y su justificación. En este caso, la privacidad de calificaciones y la oportunidad de las alertas constituyen asuntos por discutir; no se afirma que se hayan alcanzado acuerdos.
+
+La fundamentación anterior cubre los métodos utilizados en el avance. Queda pendiente ampliar otros temas de la guía, incluyendo las reglas textuales de Pohl, análisis formal y fuentes adicionales, mediante consulta directa.
+
+\section{Plan de elicitación}
+\begin{tabularx}{\textwidth}{@{}p{3cm}Y Y@{}}
+\hline Rol previsto & Técnica & Información por obtener\\\hline
+Estudiante & Entrevista & Solicitud, coordinación, seguimiento y acceso a datos propios.\\
+Docente o tutor & Entrevista & Indicadores, disponibilidad y revisión de alertas.\\
+Responsable académico & Entrevista & Reglas de alerta, permisos, corrección y alcance.\\
+Usuarios potenciales & Cuestionario & Necesidades, preferencias y dificultades del proceso.\\\hline
+\end{tabularx}
+
+Se propone la entrevista para explorar los procesos y reglas que todavía no están definidos; el cuestionario permite contrastar las preferencias entre participantes. Seleccionar personas con experiencia directa en el rol, sin recopilar notas individuales ni información identificable innecesaria. Registrar consentimiento, fecha, duración y código de fuente únicamente al ejecutar cada sesión.
+
+\subsection{Instrumentos y aplicación}
+El cuestionario aplicado tiene doce preguntas generales y diez preguntas Kano. Se conserva una copia de las preguntas y los datos exportados, sin marca temporal exacta, en el repositorio. El código ENT-01 identifica la entrevista aportada; ENC-01 a ENC-10 identifican las diez respuestas del cuestionario. No se ha establecido si la persona entrevistada también respondió al cuestionario.
+\subsection{Registro de la entrevista}
+El consentimiento registra fecha 4 de diciembre de 2026, rol estudiante, código PE-U2-P01 y autorización de grabación. Los archivos originales deben conservarse con acceso privado para el docente. El manifiesto registra sus huellas SHA-256. La Tabla~\ref{tab:entrevista} resume la transcripción aportada sin identificar a la persona.
+\small
+\begin{longtable}{@{}p{1.2cm}p{14.1cm}@{}}
+\caption{Resumen estructurado de ENT-01}\label{tab:entrevista}\\
+\hline Preg. & Hallazgo resumido\\\hline\endfirsthead
+\hline Preg. & Hallazgo resumido\\\hline\endhead
+P1 & Reconoce dificultades cuando no comprende el tema, no consigue iniciar ejercicios y las notas quedan por debajo de sus metas. \\
+P2 & Consulta notas publicadas en el SGA, calcula su avance y conversa con el docente si detecta una posible equivocación. \\
+P3 & Las notas se actualizan en momentos distintos; revisa materias por separado y solicita resumen, promedio general y ponderaciones. \\
+P4 & Primero estudia materiales y ejercicios, después pregunta a compañeros; solicita apoyo docente o tutoría grupal si persiste la dificultad. \\
+P5 & Consulta disponibilidad después de clase o por mensajes y acuerda día y hora sin coincidir con otras clases. \\
+P6 & Le cuesta encontrar disponibilidad común, confirmar la tutoría y reorganizarse cuando cambia el horario. \\
+P7 & Valora alertas para detectar descensos y posibles errores en las notas. \\
+P8 & Propone un asistente visual animado para comunicar problemas en una materia. \\
+P9 & Prefiere acceso a sus propias notas y al docente autorizado; rechaza que otros estudiantes las vean sin permiso. \\
+P10 & Considera esenciales la consulta de notas, las alertas, el seguimiento y la solicitud de tutorías; pide navegación sencilla. \\
+P11 & Prefiere celular para consultar novedades y computadora para información detallada y gráficos; quiere utilizar ambos. \\
+P12 & Solicita recordatorios de tutorías y tareas, recomendaciones de estudio, historial de tutorías y aviso sonoro ante actividades próximas al cierre. \\
+\hline\end{longtable}\normalsize
+\subsection{Resultados del cuestionario}
+El archivo actualizado contiene diez respuestas completas de personas que aceptaron participar y declararon ser estudiantes. Siete revisan sus notas a veces y tres siempre. Ocho reportaron dificultades académicas. Cinco identifican fácilmente una disminución del rendimiento y cinco solo a veces. Seis prefieren ambos dispositivos, tres celular y uno computadora. La muestra es exploratoria y no permite inferencias poblacionales.
+\begin{table}[htbp]\centering
+\caption{Frecuencias de valoración y promedio (n=10)}\label{tab:encuesta}
+\begin{tabular}{lrrrrrr}\hline Característica & 1 & 2 & 3 & 4 & 5 & Media\\\hline
+Alertas & 0 & 0 & 2 & 3 & 5 & 4,30 \\
+Historial & 0 & 0 & 1 & 5 & 4 & 4,30 \\
+Solicitud de tutorías & 0 & 1 & 0 & 4 & 5 & 4,30 \\
+Recordatorios & 0 & 0 & 0 & 4 & 6 & 4,60 \\
+Protección de datos & 0 & 0 & 0 & 3 & 7 & 4,70 \\
+\hline\end{tabular}\end{table}
+La protección de datos obtuvo una media de 4,70; los recordatorios, 4,60; las alertas, 4,30; el historial, 4,30 y las tutorías, 4,30. Las respuestas abiertas mencionan dispersión de calificaciones, organización del tiempo y estrés; incluyen propuestas de calendario, avisos de entregas y exámenes, simulación de calificaciones, gráficos y recomendaciones. Estas propuestas requieren contrastarse con las reglas institucionales. Se alcanzan las tres respuestas de la guía experimental, pero no las quince de la rúbrica completa.
+\section{Requisitos candidatos y trazabilidad}
+La Tabla~\ref{tab:candidatos} presenta 30 candidatos formulados a partir del resumen de ENT-01 y ENC-01. Las referencias P indican el número de pregunta; el término derivado identifica una decisión de diseño inferida, no una petición literal. Se conservaron 132 registros de entrada (12 resúmenes de entrevista y 120 respuestas generales), no todos equivalentes a requisitos. Los treinta candidatos iniciales se mantienen trazados a ENT-01 y ENC-01; las demás respuestas se incluyen en el CSV para contrastar y revisar la propuesta. No se afirma haber obtenido treinta necesidades crudas distintas. Las prioridades y criterios son propuestas, no acuerdos institucionales. El CSV contiene el criterio de verificación de cada candidato.
+\small
+\begin{longtable}{@{}L{1.15cm}L{.85cm}L{4.7cm}L{2.7cm}L{1.3cm}L{2.95cm}@{}}
+\caption{Candidatos preliminares, origen y prioridad}\label{tab:candidatos}\\
+\hline ID & Tipo & Candidato & Origen & Prior. & Justificación\\\hline\endfirsthead
+\hline ID & Tipo & Candidato & Origen & Prior. & Justificación\\\hline\endhead
+RC-01 & FR & Solicitar una tutoría indicando la asignatura. & ENT-01 P4,P10; ENC-01 P7 & Must & Iniciar el apoyo académico. \\
+RC-02 & FR & Consultar el estado de una solicitud propia. & ENT-01 P6 & Must & Evitar incertidumbre sobre confirmación. \\
+RC-03 & FR & Proponer un horario de tutoría. & ENT-01 P5 & Must & Coordinar disponibilidad. \\
+RC-04 & FR & Confirmar el horario acordado de una tutoría. & ENT-01 P5,P6 & Must & Distinguir propuesta y acuerdo. \\
+RC-05 & FR & Solicitar un cambio de horario de tutoría. & ENT-01 P6 & Should & Adaptarse a cambios. \\
+RC-06 & FR & Consultar el horario vigente de una tutoría. & ENT-01 P5,P6 & Must & Evitar asistencia en hora equivocada. \\
+RC-07 & D & Conservar día, hora y estado de cada tutoría. & ENT-01 P5,P6 (derivado) & Must & Identificar la sesión. \\
+RC-08 & FR & Consultar recursos de estudio asociados a una asignatura. & ENT-01 P4 (derivado) & Should & Apoyar estudio autónomo. \\
+RC-09 & FR & Consultar recursos o temas revisados en tutorías anteriores. & ENT-01 P12 & Should & Facilitar el repaso. \\
+RC-10 & FR & Consultar el historial propio de tutorías. & ENT-01 P12 & Should & Dar continuidad al apoyo. \\
+RC-11 & FR & Solicitar una tutoría grupal. & ENT-01 P4 & Could & Atender dudas compartidas. \\
+RC-12 & FR & Mostrar el promedio general del estudiante. & ENT-01 P3 & Should & Evitar cálculos dispersos. \\
+RC-13 & NFR & Ofrecer navegación que permita localizar notas, alertas y tutorías. & ENT-01 P10 & Must & Facilitar el uso. \\
+RC-14 & FR & Consultar las calificaciones propias por asignatura. & ENT-01 P2,P10; ENC-01 P6 & Must & Conocer rendimiento. \\
+RC-15 & FR & Consultar un resumen de rendimiento de todas las materias propias. & ENT-01 P3,P10; ENC-01 P11 & Must & Centralizar información. \\
+RC-16 & FR & Generar una alerta al detectar una disminución según reglas aprobadas. & ENT-01 P7,P10; ENC-01 P5 & Must & Advertir dificultades. \\
+RC-17 & FR & Permitir al docente autorizado consultar notas de su asignatura. & ENT-01 P9 & Must & Orientar el apoyo. \\
+RC-18 & FR & Mostrar avisos de actividades académicas pendientes. & ENT-01 P12; ENC-01 P12 & Should & Prevenir olvidos. \\
+RC-19 & FR & Reportar una posible inconsistencia en una nota. & ENT-01 P2,P7 (derivado) & Should & Facilitar revisión. \\
+RC-20 & D & Identificar la asignatura y fecha de actualización de cada calificación. & ENT-01 P3 (derivado) & Must & Distinguir notas actualizadas. \\
+RC-21 & NFR & Impedir que estudiantes no autorizados consulten notas ajenas. & ENT-01 P9; ENC-01 P9 & Must & Proteger privacidad. \\
+RC-22 & FR & Mostrar ponderaciones de actividades de la asignatura. & ENT-01 P3 & Should & Ayudar a interpretar notas. \\
+RC-23 & NFR & Permitir uso de funciones principales desde celular y computadora. & ENT-01 P11; ENC-01 P10 & Must & Acceso desde ambos dispositivos. \\
+RC-24 & FR & Visualizar gráficos de evolución del rendimiento. & ENT-01 P11; ENC-01 P12,P21,P22 & Could & Facilitar interpretación visual. \\
+RC-25 & R & Excluir la publicación abierta de calificaciones individuales. & ENT-01 P9 (derivado) & Won't & No exponer información personal. \\
+RC-26 & FR & Enviar recordatorios de tutorías programadas. & ENT-01 P12; ENC-01 P8,P19,P20 & Should & Reducir olvidos. \\
+RC-27 & FR & Mostrar recomendaciones para organizar el estudio. & ENT-01 P12; ENC-01 P12 & Could & Complementar el acompañamiento. \\
+RC-28 & FR & Avisar con sonido al abrir el sistema si una actividad está próxima al cierre. & ENT-01 P12 & Could & Hacer visible la urgencia. \\
+RC-29 & FR & Advertir coincidencias entre tutorías y horarios de clase registrados. & ENT-01 P5,P6 (derivado) & Should & Reducir choques de horario. \\
+RC-30 & FR & Presentar un asistente visual animado para comunicar alertas. & ENT-01 P8 & Could & Preferencia de presentación. \\\hline\end{longtable}\normalsize
+\section{Partes interesadas}
+La perspectiva del estudiante se actualizó a partir de ENT-01 P4, P9 y P10. Los valores de poder e interés y las perspectivas de los demás roles continúan siendo hipótesis.
+
+\begin{tabularx}{\textwidth}{@{}L{3.1cm}L{2cm}L{2cm}Y@{}}\hline
+Rol & Poder previsto & Interés previsto & Aspecto por confirmar\\\hline
+Estudiante & Bajo & Alto & Necesidades de apoyo y control sobre sus datos.\\
+Docente/tutor & Medio & Alto & Reglas de atención y revisión de señales.\\
+Responsable académico & Alto & Alto & Criterios, autorizaciones y decisiones.\\
+Soporte tecnológico & Medio & Medio & Integración, acceso y mantenimiento.\\\hline
+\end{tabularx}
+\section{Priorización y análisis Kano}
+La propuesta MoSCoW (Tabla~\ref{tab:candidatos}) prioriza consulta de notas, alertas, coordinación de tutorías y privacidad. Must representa lo indispensable, Should lo importante, Could lo deseable y Won't lo excluido de esta versión. No equivale a una priorización acordada con los responsables.
+\subsection{Matriz de clasificación}
+El análisis combina la respuesta sobre presencia y ausencia de cada característica según la matriz de evaluación descrita en \cite{wu2015}. A = atractiva, O = de rendimiento, M = obligatoria, I = indiferente, R = inversa y Q = cuestionable. Las abreviaturas G, E, I, T y N representan respectivamente me gusta, espero que sea así, indiferente, puedo tolerarlo y no me gusta.
+\begin{table}[htbp]\centering\caption{Matriz de doble entrada Kano}\label{tab:matrizkano}
+\begin{tabular}{lccccc}\hline Funcional / Disfuncional & G & E & I & T & N\\\hline
+G & Q & A & A & A & O\\ E & R & I & I & I & M\\ I & R & I & I & I & M\\ T & R & I & I & I & M\\ N & R & R & R & R & Q\\\hline
+\end{tabular}\end{table}
+\begin{table}[htbp]\centering\caption{Frecuencias de Kano por característica (n=10)}\label{tab:kano}
+\begin{tabularx}{\textwidth}{@{}Yrrrrrrl@{}}\hline Característica & A & O & M & I & R & Q & Moda\\\hline
+Alertas académicas & 2 & 3 & 4 & 1 & 0 & 0 & M \\
+Historial de calificaciones & 2 & 5 & 0 & 3 & 0 & 0 & O \\
+Solicitud de tutorías & 0 & 5 & 3 & 1 & 1 & 0 & O \\
+Recordatorios de tutorías & 1 & 4 & 2 & 3 & 0 & 0 & O \\
+Gráficos de rendimiento & 4 & 4 & 0 & 2 & 0 & 0 & A/O \\
+\hline\end{tabularx}\end{table}
+Se usa la categoría más frecuente por característica; en caso de empate se informan ambas sin asignar una categoría única. Alertas: M (4 de 10); historial: O (5); tutorías: O (5); recordatorios: O (4); gráficos: empate A/O (4 cada una). Una respuesta inversa en tutorías indica que no todos los participantes desean esta función. Las categorías modales no implican consenso.
+\subsection{Comparación de Kano y MoSCoW}
+Alertas (RC-16), historial (RC-14 y RC-15) y solicitudes de tutoría (RC-01) conservan prioridad Must como propuesta inicial. Las alertas se clasifican principalmente como obligatorias y las otras dos como de rendimiento. Los recordatorios (RC-26), propuestos Should, resultan principalmente de rendimiento, lo que sugiere revisar su prioridad. Los gráficos (RC-24), propuestos Could, presentan empate atractivo/rendimiento; se requiere consultar a más usuarios antes de decidir. La privacidad (RC-21) se propone Must por ENT-01 P9 y su valoración media de 4,70, aunque no se evaluó como característica Kano. Las prioridades siguen pendientes de acuerdo con los responsables.
+\section{Modelo conceptual preliminar}
+La Figura~\ref{fig:conceptual} ilustra nueve clases propuestas con atributos identificadores y multiplicidades. Las cardinalidades son supuestos; por ejemplo, se plantea una tutoría como máximo por solicitud, regla que debe confirmarse.
+\begin{figure}[htbp]
+\centering\includegraphics[width=\textwidth,height=0.62\textheight,keepaspectratio]{modelos/conceptual.png}
+\caption{Modelo conceptual propuesto, no validado}\label{fig:conceptual}
+\end{figure}
+
+El archivo editable es \texttt{modelos/conceptual.drawio}. La Figura~\ref{fig:matriz} presenta la clasificación preliminar de poder e interés. Los diagramas son propuestas de diseño; las relaciones y cardinalidades no están validadas por los responsables.
+\clearpage
+\begin{figure}[htbp]\centering\includegraphics[width=\textwidth,height=0.75\textheight,keepaspectratio]{modelos/matriz_stakeholders.png}\caption{Matriz de poder e interés propuesta}\label{fig:matriz}\end{figure}
+\clearpage
+\section{Modelos estratégicos i* 2.0}
+El modelo SD de la Figura~\ref{fig:sd} representa dependencias entre estudiante, docente, responsable académico y soporte tecnológico. El estudiante depende del docente para confirmar tutoría; el docente depende del estudiante para comunicar tema y disponibilidad y del responsable para conocer reglas de revisión; el responsable depende de soporte para acceso autorizado. Son hipótesis, no acuerdos institucionales.
+\begin{figure}[htbp]\centering\includegraphics[width=\textwidth,height=0.75\textheight,keepaspectratio]{modelos/modelo_SD.png}\caption{Modelo estratégico SD preliminar}\label{fig:sd}\end{figure}
+\clearpage
+El modelo SR de la Figura~\ref{fig:sr} presenta metas, tareas, recursos y calidades del estudiante. Se propone conocer su rendimiento, obtener apoyo oportuno y proteger sus datos. Las alternativas y contribuciones deben verificarse con usuarios. Hay líneas superpuestas en la figura que requieren mejora visual y revisión de la notación antes de su validación.
+\begin{figure}[htbp]\centering\includegraphics[width=\textwidth,height=0.75\textheight,keepaspectratio]{modelos/modelo_SR.png}\caption{Modelo estratégico SR preliminar}\label{fig:sr}\end{figure}
+\clearpage
+\section{Casos de uso y escenarios preliminares}
+Los siguientes casos son propuestas vinculadas a la tabla de candidatos: solicitar tutoría (RC-01), consultar estado (RC-02), proponer horario (RC-03), confirmar horario (RC-04), cambiar horario (RC-05), consultar historial (RC-10), consultar resumen (RC-15) y consultar notas autorizadas (RC-17). El diagrama UML de la Figura~\ref{fig:cu} muestra diez casos de uso y relaciones propuestas; deben validarse con los actores.\par
+\begin{figure}[htbp]\centering\includegraphics[width=\textwidth,height=0.75\textheight,keepaspectratio]{modelos/casos_de_uso.png}\caption{Diagrama preliminar de casos de uso}\label{fig:cu}\end{figure}
+\clearpage
+
+\subsection{Ejemplos de especificación para revisión}
+\textbf{CU-01: Solicitar tutoría.} Actor: estudiante. Precondición propuesta: sesión autorizada y asignatura identificada. Flujo: seleccionar asignatura, escribir tema, enviar solicitud; el sistema registra estado pendiente. Alternativa: información incompleta, solicitar corrección. Excepción: fallo de guardado, no confirmar el registro. Postcondición: solicitud registrada o mensaje de fallo.\par
+\textbf{CU-02: Confirmar horario.} Actor: docente/tutor. Precondición: solicitud existente y permisos. Flujo: seleccionar propuesta de horario, confirmar y consultar resultado. Alternativa: horario no disponible, mantener solicitud pendiente. Excepción: modificación concurrente, solicitar revisión. Postcondición: horario confirmado, sujeto a reglas por acordar.\par
+\textbf{CU-03: Consultar notas autorizadas.} Actor: docente autorizado. Precondición: asignatura y permisos vigentes. Flujo: seleccionar asignatura, consultar notas y revisar su fecha de actualización. Alternativa: dato dudoso, solicitar comprobación. Excepción: acceso no autorizado, denegar consulta. Postcondición: consulta realizada sin modificar notas (RC-17, RC-20, RC-21).
+\subsection{Ejemplos de historias y criterios BDD}
+\begin{enumerate}
+\item Como estudiante, quiero solicitar tutoría para recibir apoyo. Dado un acceso autorizado, cuando envío una solicitud válida, entonces aparece como pendiente (RC-01).
+\item Como estudiante, quiero consultar el horario confirmado para asistir a tiempo. Dada una tutoría confirmada, cuando consulto sus datos, entonces veo el horario vigente (RC-06).
+\item Como estudiante, quiero consultar el historial para retomar actividades. Dadas tutorías propias registradas, cuando selecciono una asignatura, entonces veo las sesiones correspondientes (RC-10).
+\item Como estudiante, quiero recibir avisos de actividades pendientes para organizar mi tiempo. Dada una actividad pendiente registrada, cuando consulto mis avisos, entonces aparece la actividad (RC-18).
+\item Como estudiante, quiero solicitar corrección de un dato para que pueda verificarse. Dado un indicador propio, cuando envío una solicitud de corrección, entonces se registra para revisión (RC-19).
+\end{enumerate}
+Las historias son ejemplos de redacción; queda pendiente verificar INVEST y los criterios con usuarios. Escenario de uso indebido propuesto: un usuario intenta consultar indicadores ajenos. El sistema debería denegar el acceso (RC-21); se requiere comprobar la política de permisos.
+\section{Análisis de conflictos y estrategias de resolución}
+\subsection{Conflicto potencial 1: acceso a calificaciones}
+\textbf{Requisitos relacionados:} RC-17, RC-21 y RC-25. \textbf{Fuente:} ENT-01 P9. \textbf{Tipo propuesto:} intereses.
+
+La persona entrevistada considera que sus calificaciones son privadas y que el docente autorizado puede consultar la información necesaria para orientarla. La tensión potencial consiste en proporcionar información para el seguimiento sin exponer las notas a usuarios ajenos. No se dispone de la posición directa de coordinación académica.
+
+\textbf{Estrategia propuesta:} buscar una alternativa que satisfaga el acompañamiento y la privacidad. Se propone limitar la consulta a datos propios y al docente autorizado para la asignatura. Como criterio preliminar de comprobación, una cuenta sin permiso debe recibir una denegación de acceso. La asignación de permisos y su alcance requieren confirmación institucional.
+
+\subsection{Conflicto potencial 2: oportunidad y calidad de alertas}
+\textbf{Requisitos relacionados:} RC-16, RC-19 y RC-20. \textbf{Fuente:} ENT-01 P2, P3 y P7. \textbf{Tipo propuesto:} datos.
+
+La detección temprana depende de la información académica disponible. El participante menciona actualizaciones en distintos momentos y posibles equivocaciones en las notas. Una alerta basada en información incorrecta podría generar una interpretación equivocada del rendimiento.
+
+\textbf{Estrategia propuesta:} mostrar la fecha de actualización, permitir reportar inconsistencias y prever revisión humana. Como criterio preliminar, el reporte de una nota dudosa debe quedar registrado sin modificar directamente la calificación. Se requiere confirmar qué reglas activan las alertas y quién puede corregir los datos.
+
+\subsection{Diferencias de preferencias en el cuestionario}
+En la Tabla~\ref{tab:kano}, la solicitud de tutorías presenta cinco respuestas de rendimiento, tres obligatorias, una indiferente y una inversa. La distribución muestra una diferencia de preferencias, no un conflicto negociado. Se plantea conservar la solicitud como una opción disponible y evitar imponer su uso. La decisión requiere contrastar las necesidades de estudiantes y docentes.
+
+\subsection{Estado de la negociación}
+No se realizaron sesiones de negociación con docentes y responsables académicos. Las estrategias anteriores son alternativas para discusión, no acuerdos. Para concluir la negociación se requiere confirmar las posiciones de los actores, registrar la alternativa aceptada, los compromisos y los requisitos resultantes. El registro se conserva en \texttt{evidencias/registro\_conflictos.md}.
+
+\section{Conclusiones y limitaciones}
+\begin{enumerate}
+\item La transcripción aportada muestra necesidades de consulta consolidada, alertas y tutorías. Es necesario confirmar la modalidad de la sesión antes de calificarla como evidencia real de campo.
+\item Las diez respuestas del cuestionario muestran interés en alertas, historial y tutorías. La muestra no permite generalizar ni establecer que todas las fuentes sean independientes.
+\item La clasificación Kano identifica una característica de categoría modal obligatoria, tres de rendimiento y un empate atractivo/rendimiento. El orden MoSCoW se mantiene como propuesta de alcance, sujeto a validación.
+\item La protección de datos y la actualización de calificaciones requieren reglas institucionales explícitas. No se dispone de respuestas de docentes ni de coordinación para definirlas.
+\item El modelo conceptual y los escenarios son propuestas técnicas; faltan la negociación real, la validación de requisitos, más entrevistas y respuestas, y la validación de los modelos i* y UML. Estos límites deben informarse al docente.
+\end{enumerate}
+\section{Participación y uso de IA}
+Según la información del integrante activo, los dos compañeros se retiraron del equipo. La modalidad individual requiere autorización del docente. Se utilizó ChatGPT (GPT-6.2) para preparar una base técnica, ejemplos de candidatos, instrumentos, escenarios y modelos preliminares, ampliar la fundamentación teórica y el análisis de conflictos, así como organizar y comprobar la compilación LaTeX. El estudiante debe revisar, corregir y explicar los ejemplos y documentar su verificación propia. La transcripción, el audio, el consentimiento y la hoja de respuestas fueron proporcionados por el estudiante; ChatGPT apoyó la síntesis, el cálculo Kano y la formulación de candidatos. La naturaleza de la entrevista y la independencia de las fuentes no fueron verificadas. No se inventaron participantes adicionales ni acuerdos de negociación. Este material es un borrador de apoyo y no debe presentarse como autoría propia o informe definitivo sin revisión y autorización académica.
+\printbibliography[title={Fuentes de consulta}]
+\end{document}
