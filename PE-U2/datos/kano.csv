@@ -1,0 +1,51 @@
+codigo,caracteristica,pregunta_funcional,pregunta_disfuncional,respuesta_funcional,respuesta_disfuncional,categoria
+ENC-01,Alertas académicas,13,14,Me gusta,No me gusta,O
+ENC-02,Alertas académicas,13,14,Espero que sea así,No me gusta,M
+ENC-03,Alertas académicas,13,14,Espero que sea así,No me gusta,M
+ENC-04,Alertas académicas,13,14,Me gusta,No me gusta,O
+ENC-05,Alertas académicas,13,14,Me gusta,Puedo tolerarlo,A
+ENC-06,Alertas académicas,13,14,Espero que sea así,Puedo tolerarlo,I
+ENC-07,Alertas académicas,13,14,Espero que sea así,No me gusta,M
+ENC-08,Alertas académicas,13,14,Me gusta,Puedo tolerarlo,A
+ENC-09,Alertas académicas,13,14,Me gusta,No me gusta,O
+ENC-10,Alertas académicas,13,14,Espero que sea así,No me gusta,M
+ENC-01,Historial de calificaciones,15,16,Me gusta,No me gusta,O
+ENC-02,Historial de calificaciones,15,16,Me gusta,No me gusta,O
+ENC-03,Historial de calificaciones,15,16,Me gusta,Puedo tolerarlo,A
+ENC-04,Historial de calificaciones,15,16,Me es indiferente,Puedo tolerarlo,I
+ENC-05,Historial de calificaciones,15,16,Me gusta,No me gusta,O
+ENC-06,Historial de calificaciones,15,16,Espero que sea así,Puedo tolerarlo,I
+ENC-07,Historial de calificaciones,15,16,Me gusta,No me gusta,O
+ENC-08,Historial de calificaciones,15,16,Espero que sea así,Me es indiferente,I
+ENC-09,Historial de calificaciones,15,16,Me gusta,No me gusta,O
+ENC-10,Historial de calificaciones,15,16,Me gusta,Puedo tolerarlo,A
+ENC-01,Solicitud de tutorías,17,18,Me gusta,No me gusta,O
+ENC-02,Solicitud de tutorías,17,18,Espero que sea así,No me gusta,M
+ENC-03,Solicitud de tutorías,17,18,Espero que sea así,Me gusta,R
+ENC-04,Solicitud de tutorías,17,18,Me gusta,No me gusta,O
+ENC-05,Solicitud de tutorías,17,18,Espero que sea así,No me gusta,M
+ENC-06,Solicitud de tutorías,17,18,Espero que sea así,No me gusta,M
+ENC-07,Solicitud de tutorías,17,18,Me gusta,No me gusta,O
+ENC-08,Solicitud de tutorías,17,18,Me gusta,No me gusta,O
+ENC-09,Solicitud de tutorías,17,18,Me gusta,No me gusta,O
+ENC-10,Solicitud de tutorías,17,18,Espero que sea así,Me es indiferente,I
+ENC-01,Recordatorios de tutorías,19,20,Me gusta,Puedo tolerarlo,A
+ENC-02,Recordatorios de tutorías,19,20,Espero que sea así,No me gusta,M
+ENC-03,Recordatorios de tutorías,19,20,Me gusta,No me gusta,O
+ENC-04,Recordatorios de tutorías,19,20,Me es indiferente,Espero que sea así,I
+ENC-05,Recordatorios de tutorías,19,20,Espero que sea así,No me gusta,M
+ENC-06,Recordatorios de tutorías,19,20,Espero que sea así,Me es indiferente,I
+ENC-07,Recordatorios de tutorías,19,20,Me gusta,No me gusta,O
+ENC-08,Recordatorios de tutorías,19,20,Espero que sea así,Puedo tolerarlo,I
+ENC-09,Recordatorios de tutorías,19,20,Me gusta,No me gusta,O
+ENC-10,Recordatorios de tutorías,19,20,Me gusta,No me gusta,O
+ENC-01,Gráficos de rendimiento,21,22,Me gusta,Me es indiferente,A
+ENC-02,Gráficos de rendimiento,21,22,Me gusta,No me gusta,O
+ENC-03,Gráficos de rendimiento,21,22,Espero que sea así,Puedo tolerarlo,I
+ENC-04,Gráficos de rendimiento,21,22,Me gusta,Me es indiferente,A
+ENC-05,Gráficos de rendimiento,21,22,Me gusta,No me gusta,O
+ENC-06,Gráficos de rendimiento,21,22,Me gusta,Me es indiferente,A
+ENC-07,Gráficos de rendimiento,21,22,Me gusta,No me gusta,O
+ENC-08,Gráficos de rendimiento,21,22,Me gusta,Puedo tolerarlo,A
+ENC-09,Gráficos de rendimiento,21,22,Me gusta,No me gusta,O
+ENC-10,Gráficos de rendimiento,21,22,Espero que sea así,Puedo tolerarlo,I
